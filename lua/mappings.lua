@@ -42,4 +42,9 @@ map("n", "<leader>fl", ":Format<CR>")
 map("n", "<leader>tt", ":lua require('base46').toggle_transparency()<CR>",
   { noremap = true, silent = true, desc = "Toggle Background Transparency" })
 
+-- Git mappings
 map("n", "<leader>gg", ":LazyGit<CR>")
+map("n", "<leader>ga", ":Gitsigns blame<CR>")
+map("n", "<leader>gh", ":Gitsigns next_hunk<CR>")
+map("n", "<leader>gu", ":Gitsigns reset_hunk<CR>")
+map("n", "<leader>gl", ":Gitsigns preview_hunk_inline<CR>")
