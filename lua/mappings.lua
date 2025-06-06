@@ -39,4 +39,7 @@ vim.api.nvim_create_user_command("Format", function(args)
 end, { range = true })
 
 map("n", "<leader>fl", ":Format<CR>")
-map("n", "<leader>tt", ":lua require('base46').toggle_transparency()<CR>", { noremap = true, silent = true, desc = "Toggle Background Transparency" })
+map("n", "<leader>tt", ":lua require('base46').toggle_transparency()<CR>",
+  { noremap = true, silent = true, desc = "Toggle Background Transparency" })
+
+map("n", "<leader>gg", ":LazyGit<CR>")
