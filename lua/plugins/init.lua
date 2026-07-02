@@ -28,14 +28,12 @@ return {
 
   {
     "nvim-treesitter/nvim-treesitter",
+    branch = "main",
     opts = require "configs.treesitter"
   },
   {
-    "nvim-treesitter/playground",
-    lazy = false,
-  },
-  {
     "nvim-treesitter/nvim-treesitter-textobjects",
+    branch = "main",
     lazy = false,
   },
   {
