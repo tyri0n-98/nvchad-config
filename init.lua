@@ -35,3 +35,11 @@ require "autocmds"
 vim.schedule(function()
   require "mappings"
 end)
+
+local function open_nvim_tree()
+  require("nvim-tree.api").tree.toggle(false, true) -- opens without stealing focus
+end
+
+vim.api.nvim_create_autocmd("VimEnter", {
+  callback = open_nvim_tree,
+})

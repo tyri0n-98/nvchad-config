@@ -19,6 +19,7 @@ local M = {
      "http",
      "graphql",
      "hyprlang",
+     "scala",
    },
    incremental_selection = {
      enable = true,
